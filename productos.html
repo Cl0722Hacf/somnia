@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Somnia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-icon">🛏️</span>
+                <span class="logo-text">Somnia</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html" class="active">Productos</a>
+        <a href="contacto.html">Contacto</a>
+    </div>
+
+    <!-- Encabezado de Página -->
+    <section class="page-header section-primary">
+        <div class="container">
+            <h1>Nuestros Colchones</h1>
+            <p>Descubre nuestra colección completa de colchones premium</p>
+        </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="basic">Básico</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+                <button class="filter-btn" data-filter="luxury">Lujo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <div class="product-card card-premium hover-lift" data-category="basic">
+                    <div class="product-image"><img src="images/FqHU9Lp2Zoyd.jpg" alt="Colchón Confort Básico"></div>
+                    <div class="product-info">
+                        <h3>Colchón Confort Básico</h3>
+                        <p class="product-description">Ideal para presupuestos ajustados sin sacrificar comodidad.</p>
+                        <ul class="product-features">
+                            <li>✓ Espuma de poliuretano</li>
+                            <li>✓ Altura: 20 cm</li>
+                            <li>✓ Funda de algodón</li>
+                            <li>✓ Garantía: 5 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$299</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card card-premium hover-lift" data-category="basic">
+                    <div class="product-image"><img src="images/H7B4q50fzGBZ.jpg" alt="Colchón Confort Plus"></div>
+                    <div class="product-info">
+                        <h3>Colchón Confort Plus</h3>
+                        <p class="product-description">Mejor soporte con espuma de calidad superior.</p>
+                        <ul class="product-features">
+                            <li>✓ Espuma de poliuretano mejorada</li>
+                            <li>✓ Altura: 22 cm</li>
+                            <li>✓ Funda de algodón premium</li>
+                            <li>✓ Garantía: 7 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$449</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card card-premium hover-lift" data-category="premium">
+                    <div class="product-image"><img src="images/UzmGMbDbSFuz.jpg" alt="Colchón Premium Deluxe"></div>
+                    <div class="product-info">
+                        <h3>Colchón Premium Deluxe</h3>
+                        <p class="product-description">Nuestro más vendido con tecnología de espuma de memoria.</p>
+                        <ul class="product-features">
+                            <li>✓ Espuma viscoelástica</li>
+                            <li>✓ Altura: 30 cm</li>
+                            <li>✓ Núcleo de muelles ensacados</li>
+                            <li>✓ Garantía: 10 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$799</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card card-premium hover-lift" data-category="premium">
+                    <div class="product-image"><img src="images/JGFVGzVWPQjl.jpg" alt="Colchón Premium Pro"></div>
+                    <div class="product-info">
+                        <h3>Colchón Premium Pro</h3>
+                        <p class="product-description">Máximo confort con tecnología de gel refrescante.</p>
+                        <ul class="product-features">
+                            <li>✓ Espuma de memoria con gel</li>
+                            <li>✓ Altura: 32 cm</li>
+                            <li>✓ Regulación térmica avanzada</li>
+                            <li>✓ Garantía: 12 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$1,099</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card card-premium hover-lift" data-category="luxury">
+                    <div class="product-image"><img src="images/cAn0Rh2XAmNi.jpg" alt="Colchón Luxury Supreme"></div>
+                    <div class="product-info">
+                        <h3>Colchón Luxury Supreme</h3>
+                        <p class="product-description">La máxima expresión de lujo y comodidad absoluta.</p>
+                        <ul class="product-features">
+                            <li>✓ Capas múltiples de espuma premium</li>
+                            <li>✓ Altura: 38 cm</li>
+                            <li>✓ Funda de seda natural</li>
+                            <li>✓ Garantía: 15 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$1,599</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-card card-premium hover-lift" data-category="luxury">
+                    <div class="product-image"><img src="images/IKJZxX4MTcYJ.jpg" alt="Colchón Luxury Platinum"></div>
+                    <div class="product-info">
+                        <h3>Colchón Luxury Platinum</h3>
+                        <p class="product-description">Colchón de edición limitada con materiales exclusivos.</p>
+                        <ul class="product-features">
+                            <li>✓ Materiales eco-friendly premium</li>
+                            <li>✓ Altura: 40 cm</li>
+                            <li>✓ Tecnología de aire acondicionado</li>
+                            <li>✓ Garantía: 20 años</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="price">$2,299</span>
+                            <button class="btn-primary btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Comparación -->
+    <section class="comparison section-warm">
+        <div class="container">
+            <h2 class="section-title">Comparación de Características</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>Básico</th>
+                            <th>Premium</th>
+                            <th>Lujo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Espuma</strong></td>
+                            <td>Poliuretano</td>
+                            <td>Viscoelástica</td>
+                            <td>Premium Multi-capa</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Altura</strong></td>
+                            <td>20-22 cm</td>
+                            <td>30-32 cm</td>
+                            <td>38-40 cm</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Soporte Lumbar</strong></td>
+                            <td>Estándar</td>
+                            <td>Avanzado</td>
+                            <td>Premium</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Regulación Térmica</strong></td>
+                            <td>Básica</td>
+                            <td>Con Gel</td>
+                            <td>Aire Acondicionado</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Garantía</strong></td>
+                            <td>5-7 años</td>
+                            <td>10-12 años</td>
+                            <td>15-20 años</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Precio</strong></td>
+                            <td>$299-$449</td>
+                            <td>$799-$1,099</td>
+                            <td>$1,599-$2,299</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section-primary">
+        <div class="container cta-content">
+            <h2>¿Necesitas Ayuda para Elegir?</h2>
+            <p>Nuestro equipo de expertos está listo para asesorarte</p>
+            <a href="contacto.html" class="btn-secondary">Contacta con Nosotros</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>Somnia</h4>
+                <p>Tu mejor inversión para un descanso de calidad.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>📧 info@colchonescalidos.com</p>
+                <p>📞 +1 (555) 123-4567</p>
+                <p>📍 Calle Principal 123, Ciudad</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Somnia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
